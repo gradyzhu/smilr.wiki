@@ -16,12 +16,14 @@ Photos
 |-------------------|-----------|--------------------------------|
 | `id`              | integer   | not null, primary key, indexed |
 | `user_id`         | integer   | not null, unique, indexed      |
-| `album_id`        | integer   |                                |
-| `description`     | text      | not null                       |
+| `album_id`        | integer   | indexed                        |
+| `description`     | text      |                                |
 | `title`           | string    | not null                       |
 | `favorites`       | boolean   | not null                       |
 | `date_taken`      | datetime  |                                |
 | `date_uploaded`   | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
 
 Albums
 
@@ -52,4 +54,3 @@ Tags
 | `name`            | string    | not null                       |
 | `photo_id`        | integer   | not null                       |
 | `created_at`      | datetime  | not null                       |
-| `updated_at`      | datetime  | not null                       |
