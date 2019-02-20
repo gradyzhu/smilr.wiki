@@ -1,0 +1,55 @@
+User
+
+ Column            | Data Type | Details                         |
+|-------------------|-----------|--------------------------------|
+| `id`              | integer   | not null, primary key, indexed |
+| `username`        | string    | not null, unique, indexed      |
+| `email`           | string    | not null, unique, indexed      |
+| `password_digest` | string    | not null                       |
+| `session_token`   | string    | not null, unique, indexed      |
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
+Photos
+
+ Column            | Data Type | Details                        |
+|-------------------|-----------|--------------------------------|
+| `id`              | integer   | not null, primary key, indexed |
+| `user_id`         | integer   | not null, unique, indexed      |
+| `album_id`        | integer   |                                |
+| `description`     | text      | not null                       |
+| `title`           | string    | not null                       |
+| `favorites`       | boolean   | not null                       |
+| `date_taken`      | datetime  |                                |
+| `date_uploaded`   | datetime  | not null                       |
+
+Albums
+
+ Column            | Data Type | Details                        |
+|-------------------|-----------|--------------------------------|
+| `id`              | integer   | not null, primary key, indexed |
+| `user_id`         | integer   | not null, unique, indexed      |
+| `name`            | string    | not null, unique               |
+| `description`     | text      |                                |
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
+Comments
+
+ Column            | Data Type | Details                        |
+|-------------------|-----------|--------------------------------|
+| `id`              | integer   | not null, primary key, indexed |
+| `author_id`       | string    | not null, unique, indexed      |
+| `body`            | string    | not null                       |
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
+Tags
+
+ Column            | Data Type | Details                        |
+|-------------------|-----------|--------------------------------|
+| `id`              | integer   | not null, primary key, indexed |
+| `name`            | string    | not null                       |
+| `photo_id`        | integer   | not null                       |
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
