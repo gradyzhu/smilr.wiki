@@ -1,7 +1,3 @@
-Schema
-Joins Tables
-
-
 
 ## User
 
