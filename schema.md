@@ -1,4 +1,9 @@
-User
+Schema
+Joins Tables
+
+
+
+## User
 
  Column            | Data Type | Details                         |
 |-------------------|-----------|--------------------------------|
@@ -10,7 +15,7 @@ User
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-Photos
+## Photos
 
  Column            | Data Type | Details                        |
 |-------------------|-----------|--------------------------------|
@@ -25,7 +30,7 @@ Photos
 | `updated_at`      | datetime  | not null                       |
 
 
-Albums
+## Albums
 
  Column            | Data Type | Details                        |
 |-------------------|-----------|--------------------------------|
@@ -36,9 +41,11 @@ Albums
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-Comments
+## Comments
 
- Column            | Data Type | Details                        |
+ 
+
+Column            | Data Type | Details                        |
 |-------------------|-----------|--------------------------------|
 | `id`              | integer   | not null, primary key, indexed |
 | `author_id`       | string    | not null, unique, indexed      |
@@ -46,7 +53,7 @@ Comments
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-Tags
+## Tags
 
  Column            | Data Type | Details                        |
 |-------------------|-----------|--------------------------------|
