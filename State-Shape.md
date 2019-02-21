@@ -6,29 +6,33 @@
         id: 1,
         user_id: 11,
         album_id: 3,
-        title: "back at Moe's"
-        description: "the boy barney and having a grandiose time"
+        title: "back at Moe's",
+        description: "the boy barney and I having a grandiose time",
+        faver_ids: [11, 25]
       },
       2: {
         id: 2,
         user_id: 11,
         album_id: null,
-        title: "mags-lis-bart"
-        description: "these silly kids will never grow up"
+        title: "mags-lis-bart",
+        description: "these silly kids will never grow up",
+        faver_ids: [25]
       },
       3: {
         id: 3,
         user_id: 25,
         album_id: null,
-        title: "thrill-house"
-        description: "no comment needed"
+        title: "thrill-house",
+        description: "no comment needed",
+        faver_ids: []
       },
       4: {
         id: 4,
         user_id: 25,
         album_id: null,
-        title: "me and my little sister!"
-        description: "you're a pain in the butt but i still love ya"
+        title: "me and my little sister!",
+        description: "you're a pain in the butt but i still love ya",
+        faver_ids: []
       }
 
     },
@@ -88,6 +92,24 @@
         name: bff,
         taggerIds: []
       }
+    },
+    faves: {
+      1: {
+        id: 1,
+        faver_id: 11,
+        photo_id: 1
+      },
+      2: {
+        id: 2,
+        faver_id: 25,
+        photo_id: 2
+      },
+      3: {
+        id: 3,
+        faver_id: 25,
+        photo_id: 1
+      }
+}
     }
   },
   ui: {
