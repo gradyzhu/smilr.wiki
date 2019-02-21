@@ -20,19 +20,22 @@
     users: {
       11: {
         id: 11,
-        username: "blue_macaw",
-        email: "homersimpson@gmail.com"
-        authoredChirpIds: [1, 3],
-        likedChirpIds: [1],
-        
+        username: "homieslice",
+        email: "homer@gmail.com"
+        uploadedPhotos: [1, 2]
+        ownedAlbums: [1]
+        authoredComments: [1, 3],
+        favedPhotos: [1]
       },
       25: {
         id: 25,
-        username: "blue_toucan",
-        authoredChirpIds: [2],
-        likedChirpIds: [1, 3],
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
-      }
+        username: "bartman",
+        email: "bart@gmail.com"
+        uploadedPhotos: [3, 4]
+        ownedAlbums: [2]
+        authoredComments: [2],
+        favedPhotos: [2],
+     }
     }
   },
   ui: {
