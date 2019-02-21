@@ -8,7 +8,7 @@
         album_id: 1,
         title: "back at Moe's",
         description: "the boy barney and I having a grandiose time",
-        faver_ids: [11, 25]
+        faver_ids: [11, 25],
         comment_ids: [1, 3]
       },
       2: {
@@ -17,7 +17,7 @@
         album_id: null,
         title: "mags-lis-bart",
         description: "these silly kids will never grow up",
-        faver_ids: [25]
+        faver_ids: [25],
         comment_ids: [2]
       },
       3: {
@@ -26,7 +26,7 @@
         album_id: null,
         title: "thrill-house",
         description: "no comment needed",
-        faver_ids: []
+        faver_ids: [],
         comment_ids: []
       },
       4: {
@@ -72,18 +72,18 @@
       1: {
         id: 1,
         author_id: 11,
-        photo_id: 1
+        photo_id: 1,
         body: "<3"
       },
       2: {
         id: 2,
         author_id: 25,
-        photo_id: 2
+        photo_id: 2,
         body: "aye carumba!"
       },
       3: {
         id: 3,
-        photo_id: 1
+        photo_id: 1,
         author_id: 11,
         body: "wowwww"
       }
