@@ -20,7 +20,6 @@
 | `album_id`        | integer   | indexed                        |
 | `description`     | text      |                                |
 | `title`           | string    | not null                       |
-| `favorites`       | boolean   | not null                       |
 | `date_taken`      | datetime  |                                |
 | `date_uploaded`   | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
