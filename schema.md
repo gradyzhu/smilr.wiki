@@ -27,6 +27,7 @@
 | `date_uploaded`   | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
+* `user_id`, unique
 
 ## Albums
 
@@ -39,6 +40,9 @@
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
+* `user_id`, unique
+* `name`, unique
+
 ## Comments
 
  
@@ -46,10 +50,14 @@
 Column            | Data Type | Details                        |
 |-------------------|-----------|--------------------------------|
 | `id`              | integer   | not null, primary key, indexed |
-| `author_id`       | string    | not null, unique, indexed      |
+| `author_id`       | integer   | not null, unique, indexed      |
+| `photo_id`        | integer   | not null, unique, indexed      |
 | `body`            | string    | not null                       |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
+
+* `author_id`, unique
+* `photo_id`, unique
 
 ## Tags
 
@@ -65,8 +73,11 @@ Column            | Data Type | Details                        |
  Column            | Data Type | Details                        |
 |-------------------|-----------|--------------------------------|
 | `id`              | integer   | not null, primary key, indexed |
-| `faver_id`        | integer   | not null                       |
-| `photo_id`        | integer   | not null                       |
+| `faver_id`        | integer   | not null, unique               |
+| `photo_id`        | integer   | not null, unique               |
+
+* `faver_id`, unique
+* `photo_id`, unique
 
 ## Follows
 
