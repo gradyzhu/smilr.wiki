@@ -11,6 +11,9 @@
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
+* `username`, unique
+* `email`, unique
+
 ## Photos
 
  Column            | Data Type | Details                        |
@@ -56,3 +59,18 @@ Column            | Data Type | Details                        |
 | `name`            | string    | not null                       |
 | `photo_id`        | integer   | not null                       |
 | `created_at`      | datetime  | not null                       |
+
+## Faves
+
+ Column            | Data Type | Details                        |
+|-------------------|-----------|--------------------------------|
+| `id`              | integer   | not null, primary key, indexed |
+| `faver_id`        | integer   | not null                       |
+| `photo_id`        | integer   | not null                       |
+
+## Follows
+
+ Column            | Data Type | Details                        |
+|-------------------|-----------|--------------------------------|
+| `id`              | integer   | not null, primary key, indexed |
+| `account_id`      | integer   | not null                       |
