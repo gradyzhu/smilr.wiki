@@ -85,12 +85,12 @@
       1: {
         id: 1,
         name: family,
-        taggerIds: []
+        taggedPhotosIds: []
       },
       2: {
         id: 2,
         name: bff,
-        taggerIds: []
+        taggedPhotoIds: []
       }
     },
     faves: {
