@@ -44,9 +44,9 @@
       11: {
         id: 11,
         username: "homieslice",
-        email: "homer@simp.com"
-        uploadedPhotos: [1, 2]
-        ownedAlbums: [1]
+        email: "homer@simp.com",
+        uploadedPhotos: [1, 2],
+        ownedAlbums: [1],
         authoredComments: [1, 3],
         favedPhotos: [1]
       },
@@ -76,6 +76,18 @@
         author_id: 11,
         body: "wowwww"
       }
+    },
+    tags: {
+      1: {
+        id: 1,
+        name: family,
+        taggerIds: []
+      },
+      2: {
+        id: 2,
+        name: bff,
+        taggerIds: []
+      }
     }
   },
   ui: {
@@ -83,8 +95,7 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
   },
-  session: { currentUserId: 25 }
+  session: { currentUserId: 11 }
 }
 ```
