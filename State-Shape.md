@@ -47,18 +47,12 @@
       11: {
         id: 11,
         username: "homieslice",
-        email: "homer@simp.com",
-        uploadedPhotos: [1, 2],
-        ownedAlbums: [1],
-        authoredComments: [1, 3],
+        email: "homer@simp.com"
       },
       25: {
         id: 25,
         username: "bartman",
         email: "bart@simp.com",
-        uploadedPhotos: [3, 4],
-        ownedAlbums: [],
-        authoredComments: [2],
      }
     },
 
