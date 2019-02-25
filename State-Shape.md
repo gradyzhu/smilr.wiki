@@ -39,7 +39,6 @@
         name: "The Family",
         description: "My beautiful family, Santa's Little Helper, and Snowball",
         owner_id: 11, 
-        housedPhotoIds: [1]
       }
     },
 
