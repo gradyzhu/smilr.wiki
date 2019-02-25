@@ -9,7 +9,7 @@
 | Route                | Details              |
 | -------------------- |:--------------------:|
 | `GET /api/users`     | shows user's photos  |
-| `POST /api/users`    | centered             | 
+| `POST /api/users`    | sign's up a user     | 
 
 
 ### `session`
