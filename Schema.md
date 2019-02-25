@@ -1,5 +1,5 @@
 
-## User
+## `User`
 
  Column            | Data Type | Details                         |
 |-------------------|-----------|--------------------------------|
@@ -13,8 +13,9 @@
 
 * `username`, unique
 * `email`, unique
+* `session_token`, unique
 
-## Photos
+## `Photos`
 
  Column            | Data Type | Details                        |
 |-------------------|-----------|--------------------------------|
@@ -27,9 +28,11 @@
 | `date_uploaded`   | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-* `user_id`, unique
+* `user_id`, unique, foreign key
+* `album_id`, unique, foreign key
 
-## Albums
+
+## `Albums`
 
  Column            | Data Type | Details                        |
 |-------------------|-----------|--------------------------------|
@@ -40,10 +43,10 @@
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-* `user_id`, unique
+* `user_id`, unique, foreign key
 * `name`, unique
 
-## Comments
+## `Comments`
 
  
 
@@ -56,10 +59,10 @@ Column            | Data Type | Details                        |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-* `author_id`, unique
-* `photo_id`, unique
+* `author_id`, unique, foreign key
+* `photo_id`, unique, foreign key
 
-## Tags
+## `Tags`
 
  Column            | Data Type | Details                        |
 |-------------------|-----------|--------------------------------|
@@ -68,7 +71,7 @@ Column            | Data Type | Details                        |
 | `photo_id`        | integer   | not null                       |
 | `created_at`      | datetime  | not null                       |
 
-## Faves
+## `Faves`
 
  Column            | Data Type | Details                        |
 |-------------------|-----------|--------------------------------|
@@ -79,7 +82,7 @@ Column            | Data Type | Details                        |
 * `faver_id`, unique
 * `photo_id`, unique
 
-## Follows
+## `Follows`
 
  Column            | Data Type | Details                        |
 |-------------------|-----------|--------------------------------|
