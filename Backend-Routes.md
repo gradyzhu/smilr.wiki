@@ -38,7 +38,7 @@
 | `GET /api/users/:user_id/albums`       | shows all of a user's albums          |
 | `GET /api/users/:user:id/albums/:id`   | shows a specific user's album         |
 | `POST /api/users/:user_id/albums`      | creates an album                      |
-| `PATCH /api/users/:user_id/albums/:id  | edits an album                        |
+| `PATCH /api/users/:user_id/albums/:id` | edits an album                        |
 | `DELETE /api/users/:user_id/:id`       | deletes an album                      |
 
 
