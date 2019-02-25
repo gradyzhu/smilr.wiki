@@ -1,7 +1,7 @@
 
-### Schema
+# Schema
 
-## `User`
+### `User`
 
  Column            | Data Type | Details                         |
 |-------------------|-----------|--------------------------------|
@@ -17,7 +17,7 @@
 * `email`, unique
 * `session_token`, unique
 
-## `Photos`
+### `Photos`
 
  Column            | Data Type | Details                        |
 |-------------------|-----------|--------------------------------|
@@ -34,7 +34,7 @@
 * `album_id`, unique, foreign key
 
 
-## `Albums`
+### `Albums`
 
  Column            | Data Type | Details                        |
 |-------------------|-----------|--------------------------------|
@@ -48,7 +48,7 @@
 * `user_id`, unique, foreign key
 * `name`, unique
 
-## `Comments`
+### `Comments`
 
  
 
@@ -64,7 +64,7 @@ Column            | Data Type | Details                        |
 * `author_id`, unique, foreign key
 * `photo_id`, unique, foreign key
 
-## `Tags`
+### `Tags`
 
  Column            | Data Type | Details                        |
 |-------------------|-----------|--------------------------------|
@@ -74,9 +74,9 @@ Column            | Data Type | Details                        |
 
 * `photo_id`, unique, foreign key
 
-### Joins Tables
+## Joins Tables
 
-## `Album Photos`
+### `Album Photos`
 
  Column            | Data Type | Details                        |
 |-------------------|-----------|--------------------------------|
@@ -85,7 +85,7 @@ Column            | Data Type | Details                        |
 | `photo_id`              | integer   | not null |
 
 
-## `Photo Tags`
+### `Photo Tags`
 
  Column            | Data Type | Details                        |
 |-------------------|-----------|--------------------------------|
