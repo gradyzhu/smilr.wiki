@@ -1,8 +1,10 @@
 ## HTML
 
+*`GET / StaticPagesController#root`
+
 ## API EndPoints
 
-## `users`
+### `users`
 
 | Route                | Details              |
 | -------------------- |:--------------------:|
@@ -10,7 +12,7 @@
 | `POST /api/users`    | centered             | 
 
 
-## `session`
+### `session`
 
 | Route                     | Details       |
 | ------------------------- |:-------------:|
@@ -18,7 +20,7 @@
 | `DELETE /api/sessions`    | logs out user | 
 
 
-## `photos`
+### `photos`
 
 | Route                           | Details                               |
 | ------------------------------- |:-------------------------------------:|
@@ -31,7 +33,7 @@
 | `GET /api/users/:user_id/photos`| shows all of a specific user's photos |
 
 
-## `albums`
+### `albums`
 
 | Route                                  | Details                               |
 | ---------------------------------------|:-------------------------------------:|
@@ -42,14 +44,14 @@
 | `DELETE /api/users/:user_id/:id`       | deletes an album                      |
 
 
-## `comments`
+### `comments`
 
 | Route                                  | Details                               |
 | ---------------------------------------|:-------------------------------------:|
 | `POST /api/photos/:photo_id/comments`  | creates a new comment                 |
 | `DELETE /api/photos/:photo_id/comments`| deletes a comment                     |
 
-## `tags`
+### `tags`
 
 | Route                                  | Details                               |
 | ---------------------------------------|:-------------------------------------:|
