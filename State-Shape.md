@@ -32,6 +32,7 @@
       }
 
     },
+
     albums: {
       1: {
         id: 1,
@@ -41,6 +42,7 @@
         housedPhotoIds: [1]
       }
     },
+
     users: {
       11: {
         id: 11,
@@ -49,7 +51,6 @@
         uploadedPhotos: [1, 2],
         ownedAlbums: [1],
         authoredComments: [1, 3],
-        favedPhotos: [1]
       },
       25: {
         id: 25,
@@ -58,9 +59,9 @@
         uploadedPhotos: [3, 4],
         ownedAlbums: [],
         authoredComments: [2],
-        favedPhotos: [2],
      }
     },
+
     comments: {
       1: {
         id: 1,
@@ -81,63 +82,68 @@
         body: "wowwww"
       }
     },
+
     tags: {
       1: {
         id: 1,
-        name: family,
-        taggedPhotosIds: []
+        name: "family",
       },
       2: {
         id: 2,
-        name: bff,
-        taggedPhotoIds: []
+        name: "bff",
       }
     },
-    photoFaves: {
-      1: {
-        id: 1,
-        faver_id: 11,
-        photo_id: 1
-      },
-      2: {
-        id: 2,
-        faver_id: 25,
-        photo_id: 2
-      },
+
+    photoTags: {
       3: {
-        id: 3,
-        faver_id: 25,
-        photo_id: 1
+        id: 3, 
+        photo_id: 1,
+        tag_id: 10
+      },
+      82: {
+        id: 82, 
+        photo_id: 3,
+	tag_id: 12
       }
-    }
+    },
+        
     photoComments: {
       1: {
       	id: 1,
 	photo_id:,
-	author_id:,
 	comment_id: 
       },
       2: {
       	id: 2,
 	photo_id:,
-        author_id:,
 	comment_id: 
       }
-    }
+    },
+
     albumPhotos: {
       1: {
       	id: 1,
-        photo_id:,
-	album_id:,
-	owner_id: 
+        photo_id: 34,
+	album_id: 72,
       },
       2: {
       	id: 2,
-        photo_id:,
-	album_id:,
-	owner_id: 
+        photo_id: 21,
+	album_id: 15,
       },
-    }
+    },
+
+    ownerAlbums: {
+      23: {
+        id: 23
+        owner_id: 3
+        album_id: 7
+      },
+      32: {
+        id: 32
+        owner_id: 4
+        album_id: 12
+      }
   },
   ui: {
     loading: true/false
