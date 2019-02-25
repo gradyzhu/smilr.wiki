@@ -1,32 +1,32 @@
-```
+```javascript
 {
   entities: {
     photos: {
       1: {
         id: 1,
-        user_id: 11,
-        album_id: 1,
+        userId: 11,
+        albumId: 1,
         title: "back at Moe's",
         description: "the boy barney and I having a grandiose time"
       },
       2: {
         id: 2,
-        user_id: 11,
-        album_id: null,
+        userId: 11,
+        albumId: null,
         title: "mags-lis-bart",
         description: "these silly kids will never grow up"
       },
       3: {
         id: 3,
-        user_id: 25,
-        album_id: null,
+        userId: 25,
+        albumId: null,
         title: "thrill-house",
         description: "no comment needed"
       },
       4: {
         id: 4,
-        user_id: 25,
-        album_id: null,
+        userId: 25,
+        albumId: null,
         title: "me and my little sister!",
         description: "you're a pain in the butt but i still love ya",
       }
@@ -38,7 +38,7 @@
         id: 1,
         name: "The Family",
         description: "My beautiful family, Santa's Little Helper, and Snowball",
-        owner_id: 11, 
+        ownerId: 11, 
       }
     },
 
@@ -58,20 +58,20 @@
     comments: {
       1: {
         id: 1,
-        author_id: 11,
-        photo_id: 1,
+        authorId: 11,
+        photoId: 1,
         body: "<3"
       },
       2: {
         id: 2,
-        author_id: 25,
-        photo_id: 2,
+        authorId: 25,
+        photoId: 2,
         body: "aye carumba!"
       },
       3: {
         id: 3,
-        photo_id: 1,
-        author_id: 11,
+        authorId: 11,
+        photoId: 1,
         body: "wowwww"
       }
     },
@@ -90,52 +90,52 @@
     photoTags: {
       3: {
         id: 3, 
-        photo_id: 1,
-        tag_id: 10
+        photoId: 1,
+        tagId: 10
       },
       82: {
         id: 82, 
-        photo_id: 3,
-	tag_id: 12
+        photoId: 3,
+	tagId: 12
       }
     },
         
     photoComments: {
       1: {
       	id: 1,
-	photo_id:,
-	comment_id: 
+	photoId:,
+	commentId: 
       },
       2: {
       	id: 2,
-	photo_id:,
-	comment_id: 
+	photoId:,
+	commentId: 
       }
     },
 
     albumPhotos: {
       1: {
       	id: 1,
-        photo_id: 34,
-	album_id: 72,
+        photoId: 34,
+	albumId: 72,
       },
       2: {
       	id: 2,
-        photo_id: 21,
-	album_id: 15,
+        photoId: 21,
+	albumId: 15,
       },
     },
 
     ownerAlbums: {
       23: {
         id: 23
-        owner_id: 3
-        album_id: 7
+        ownerId: 3
+        albumId: 7
       },
       32: {
         id: 32
-        owner_id: 4
-        album_id: 12
+        ownerId: 4
+        albumId: 12
       }
   },
   ui: {
