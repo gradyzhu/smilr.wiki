@@ -76,7 +76,7 @@ Column            | Data Type | Details                        |
 
 
 
-## Joins Tables
+# Joins Tables
 
 ### `Album Photos`
 
