@@ -74,6 +74,8 @@ Column            | Data Type | Details                        |
 
 * `photo_id`, unique, foreign key
 
+
+
 ## Joins Tables
 
 ### `Album Photos`
