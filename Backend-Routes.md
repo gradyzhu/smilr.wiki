@@ -14,18 +14,18 @@
 
 | Route        | Details        |
 | ------------- |:-------------:|
-| `POST /api/session`     |  logs in user |
+| `POST /api/session`     | logs in user |
 | `DELETE /api/sessions`    | logs out user | 
 
 
 ## `photos`
 
-| Route        | Details        |
-| ------------- |:-------------:|
-| `GET /api/photos`     | shows all photos |
-| `GET /api/photos/:id`     |  shows a specific photo |
-| `POST /api/photos`     |  creates a photos |
-| `POST /api/photos/:id`     |  edits a photo |
-| `PATCH /api/photos/:id`     |  updates a photo |
-| `DELETE /api/photos/:id`     |  deletes a photo |
-| `GET /api/users/:user_id/photos`  |  shows all of a specific user's photos |
+| Route                           | Details                               |
+| ------------------------------- |:-------------------------------------:|
+| `GET /api/photos`               | shows all photos                      |
+| `GET /api/photos/:id`           | shows a specific photo                |
+| `POST /api/photos`              | creates a photos                      |
+| `POST /api/photos/:id`          | edits a photo                         |
+| `PATCH /api/photos/:id`         | updates a photo                       |
+| `DELETE /api/photos/:id`        | deletes a photo                       |
+| `GET /api/users/:user_id/photos`| shows all of a specific user's photos |
