@@ -1,4 +1,6 @@
 
+### Schema
+
 ## `User`
 
  Column            | Data Type | Details                         |
@@ -68,7 +70,26 @@ Column            | Data Type | Details                        |
 |-------------------|-----------|--------------------------------|
 | `id`              | integer   | not null, primary key, indexed |
 | `name`            | string    | not null                       |
-| `photo_id`        | integer   | not null                       |
 | `created_at`      | datetime  | not null                       |
 
 * `photo_id`, unique, foreign key
+
+### Joins Tables
+
+## `Album Photos`
+
+ Column            | Data Type | Details                        |
+|-------------------|-----------|--------------------------------|
+| `id`              | integer   | not null, primary key, indexed |
+| `album_id`              | integer   | not null |
+| `photo_id`              | integer   | not null |
+
+
+## `Photo Tags`
+
+ Column            | Data Type | Details                        |
+|-------------------|-----------|--------------------------------|
+| `id`              | integer   | not null, primary key, indexed |
+| `tag_id`              | integer   | not null |
+| `photo_id`              | integer   | not null |
+| `created_at`      | datetime  | not null                       |
