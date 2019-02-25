@@ -41,7 +41,7 @@ Smilr is a photo sharing platform that links users through account follows.  Use
   * author comments on photo
   * delete comments on photo
 
-### Tags (2 days (3/8 - 3/9)
+### Tags (2 days (3/8 - 3/9))
 
 * Logged In Functionality:
 
@@ -49,5 +49,5 @@ Smilr is a photo sharing platform that links users through account follows.  Use
   * remove tag from photo
   * view photos with same tag
 
-### Production README (1 day)
+### Production README (1 day (3/10))
 
