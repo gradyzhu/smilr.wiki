@@ -44,10 +44,14 @@
 
 ## `comments`
 
+| Route                                  | Details                               |
+| ---------------------------------------|:-------------------------------------:|
 | `POST /api/photos/:photo_id/comments`  | creates a new comment                 |
 | `DELETE /api/photos/:photo_id/comments`| deletes a comment                     |
 
 ## `tags`
 
+| Route                                  | Details                               |
+| ---------------------------------------|:-------------------------------------:|
 | `POST /api/photos/:photo_id/tags`  | tags a photo                |
 | `DELETE /api/photos/:photo_id/tags`| removes tag from photo      |
