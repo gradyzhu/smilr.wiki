@@ -13,10 +13,6 @@
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-* `username`, unique
-* `email`, unique
-* `session_token`, unique
-
 ### `Photos`
 
  Column            | Data Type | Details                        |
@@ -30,8 +26,8 @@
 | `date_uploaded`   | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-* `user_id`, unique, foreign key
-* `album_id`, unique, foreign key
+* `user_id`, foreign key
+* `album_id`, foreign key
 
 
 ### `Albums`
@@ -45,8 +41,7 @@
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-* `user_id`, unique, foreign key
-* `name`, unique
+* `user_id`, foreign key
 
 ### `Comments`
 
@@ -61,8 +56,8 @@ Column            | Data Type | Details                        |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-* `author_id`, unique, foreign key
-* `photo_id`, unique, foreign key
+* `author_id`, foreign key
+* `photo_id`, foreign key
 
 ### `Tags`
 
@@ -72,13 +67,13 @@ Column            | Data Type | Details                        |
 | `name`            | string    | not null                       |
 | `created_at`      | datetime  | not null                       |
 
-* `photo_id`, unique, foreign key
+* `photo_id`, foreign key
 
 
 
 # Joins Tables
 
-### `Album Photos`
+### `AlbumPhotos`
 
  Column            | Data Type | Details                        |
 |-------------------|-----------|--------------------------------|
@@ -87,7 +82,7 @@ Column            | Data Type | Details                        |
 | `photo_id`              | integer   | not null |
 
 
-### `Photo Tags`
+### `PhotoTags`
 
  Column            | Data Type | Details                        |
 |-------------------|-----------|--------------------------------|
