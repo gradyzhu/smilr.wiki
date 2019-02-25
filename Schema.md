@@ -71,20 +71,4 @@ Column            | Data Type | Details                        |
 | `photo_id`        | integer   | not null                       |
 | `created_at`      | datetime  | not null                       |
 
-## `Faves`
-
- Column            | Data Type | Details                        |
-|-------------------|-----------|--------------------------------|
-| `id`              | integer   | not null, primary key, indexed |
-| `faver_id`        | integer   | not null, unique               |
-| `photo_id`        | integer   | not null, unique               |
-
-* `faver_id`, unique
-* `photo_id`, unique
-
-## `Follows`
-
- Column            | Data Type | Details                        |
-|-------------------|-----------|--------------------------------|
-| `id`              | integer   | not null, primary key, indexed |
-| `account_id`      | integer   | not null                       |
+* `photo_id`, unique, foreign key
