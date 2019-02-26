@@ -1,6 +1,18 @@
 ```javascript
 {
   entities: {
+    users: {
+      11: {
+        id: 11,
+        username: "homieslice",
+        email: "homer@simp.com"
+      },
+      25: {
+        id: 25,
+        username: "bartman",
+        email: "bart@simp.com",
+     }
+    },
     photos: {
       1: {
         id: 1,
@@ -30,9 +42,7 @@
         title: "me and my little sister!",
         description: "you're a pain in the butt but i still love ya",
       }
-
     },
-
     albums: {
       1: {
         id: 1,
@@ -41,20 +51,6 @@
         ownerId: 11, 
       }
     },
-
-    users: {
-      11: {
-        id: 11,
-        username: "homieslice",
-        email: "homer@simp.com"
-      },
-      25: {
-        id: 25,
-        username: "bartman",
-        email: "bart@simp.com",
-     }
-    },
-
     comments: {
       1: {
         id: 1,
@@ -75,7 +71,6 @@
         body: "wowwww"
       }
     },
-
     tags: {
       1: {
         id: 1,
@@ -86,33 +81,6 @@
         name: "bff",
       }
     },
-
-    photoTags: {
-      3: {
-        id: 3, 
-        photoId: 1,
-        tagId: 10
-      },
-      82: {
-        id: 82, 
-        photoId: 3,
-	tagId: 12
-      }
-    },
-        
-    photoComments: {
-      1: {
-      	id: 1,
-	photoId:,
-	commentId: 
-      },
-      2: {
-      	id: 2,
-	photoId:,
-	commentId: 
-      }
-    },
-
     albumPhotos: {
       1: {
       	id: 1,
@@ -125,18 +93,18 @@
 	albumId: 15,
       },
     },
-
-    ownerAlbums: {
-      23: {
-        id: 23
-        ownerId: 3
-        albumId: 7
+    taggings: {
+      3: {
+        id: 3, 
+        photoId: 1,
+        tagId: 10
       },
-      32: {
-        id: 32
-        ownerId: 4
-        albumId: 12
+      82: {
+        id: 82, 
+        photoId: 3,
+	tagId: 12
       }
+    },
   },
   ui: {
     loading: true/false
