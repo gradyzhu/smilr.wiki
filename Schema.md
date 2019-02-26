@@ -26,8 +26,8 @@
 | `date_uploaded`   | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-* `user_id`, foreign key
-* `album_id`, foreign key
+* `user_id`, foreign key, indexed
+* `album_id`, foreign key, indexed
 
 
 ### `Albums`
@@ -41,7 +41,7 @@
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-* `user_id`, foreign key
+* `user_id`, foreign key, indexed
 
 ### `Comments`
 
@@ -56,8 +56,8 @@ Column            | Data Type | Details                        |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-* `author_id`, foreign key
-* `photo_id`, foreign key
+* `author_id`, foreign key, indexed
+* `photo_id`, foreign key, indexed
 
 ### `Tags`
 
@@ -75,19 +75,19 @@ Column            | Data Type | Details                        |
  Column            | Data Type | Details                        |
 |-------------------|-----------|--------------------------------|
 | `id`              | integer   | not null, primary key, indexed |
-| `album_id`              | integer   | not null |
-| `photo_id`              | integer   | not null |
+| `album_id`              | integer   | not null, indexed |
+| `photo_id`              | integer   | not null, indexed |
 
-* `album_id`, foreign key
-* `photo_id`, foreign key
+* `album_id`, foreign key, indexed
+* `photo_id`, foreign key, indexed
 
 ### `PhotoTags`
 
  Column            | Data Type | Details                        |
 |-------------------|-----------|--------------------------------|
 | `id`              | integer   | not null, primary key, indexed |
-| `tag_id`              | integer   | not null |
-| `photo_id`              | integer   | not null |
+| `tag_id`              | integer   | not null, indexed |
+| `photo_id`              | integer   | not null, indexed |
 
-* `tag_id`, foreign key
-* `photo_id`, foreign key
+* `tag_id`, foreign key, indexed
+* `photo_id`, foreign key, indexed
