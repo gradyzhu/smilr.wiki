@@ -26,11 +26,11 @@
 | ------------------------------- |-------------------------------------|
 | `GET /api/photos`               | shows all photos                      |
 | `GET /api/photos/:id`           | shows a specific photo                |
-| `POST /api/photos`              | creates a photos                      |
+| `POST /api/photos`              | creates a photo                     |
 | `POST /api/photos/:id`          | edits a photo                         |
 | `PATCH /api/photos/:id`         | updates a photo                       |
 | `DELETE /api/photos/:id`        | deletes a photo                       |
-| `GET /api/users/:user_id/photos`| shows all of a specific user's photos |
+| `GET /api/users/:user_id/photos`| shows all of a user's photos |
 
 
 ### `albums`
@@ -38,7 +38,7 @@
 | Route                                  | Description                              |
 | ---------------------------------------|-------------------------------------|
 | `GET /api/users/:user_id/albums`       | shows all of a user's albums          |
-| `GET /api/users/:user:id/albums/:id`   | shows a specific user's album         |
+| `GET /api/users/:user_id/albums/:id`   | shows a specific user's album         |
 | `POST /api/users/:user_id/albums`      | creates an album                      |
 | `PATCH /api/users/:user_id/albums/:id` | edits an album                        |
 | `DELETE /api/users/:user_id/:id`       | deletes an album                      |
@@ -49,11 +49,11 @@
 | Route                                  | Description                               |
 | ---------------------------------------|-------------------------------------|
 | `POST /api/photos/:photo_id/comments`  | creates a new comment                 |
-| `DELETE /api/photos/:photo_id/comments`| deletes a comment                     |
+| `DELETE /api/comments/:id`| deletes a comment                     |
 
 ### `tags`
 
 | Route                                  | Description                               |
 | ---------------------------------------|-------------------------------------|
-| `POST /api/photos/:photo_id/tags`  | tags a photo                |
-| `DELETE /api/photos/:photo_id/tags`| removes tag from photo      |
+| `POST /api/tags`  | tags a photo                |
+| `DELETE /api/tags/:id`| removes tag from photo      |
