@@ -15,16 +15,16 @@
 
 ### `photos`
 
- Column            | Data Type | Details                        |
-|-------------------|-----------|--------------------------------|
-| `id`              | integer   | not null, primary key, indexed |
+ Column            | Data Type | Details                                      |
+|-------------------|-----------|--------------------------------             |
+| `id`              | integer   | not null, primary key, indexed              |
 | `user_id`         | integer   | not null, unique, indexed, foreign key      |
 | `album_id`        | integer   | indexed, foreign key                        |
-| `title`           | string    | not null                       |
-| `description`     | text      |                                |
-| `date_taken`      | datetime  |                                |
-| `date_uploaded`   | datetime  | not null                       |
-| `updated_at`      | datetime  | not null                       |
+| `title`           | string    |                                             |
+| `description`     | text      |                                             |
+| `date_taken`      | datetime  |                                             |
+| `date_uploaded`   | datetime  | not null                                    |
+| `updated_at`      | datetime  | not null                                    |
 
 * `user_id` foreign key references `users`
 * `album_id` foreign key references `albums`
