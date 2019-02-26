@@ -1,7 +1,7 @@
 
 # Database Schema
 
-### `User`
+### `user`
 
  Column            | Data Type | Details                         |
 |-------------------|-----------|--------------------------------|
@@ -13,53 +13,53 @@
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-### `Photos`
+### `photos`
 
  Column            | Data Type | Details                        |
 |-------------------|-----------|--------------------------------|
 | `id`              | integer   | not null, primary key, indexed |
-| `user_id`         | integer   | not null, unique, indexed      |
-| `album_id`        | integer   | indexed                        |
+| `user_id`         | integer   | not null, unique, indexed, foreign key      |
+| `album_id`        | integer   | indexed, foreign key                        |
 | `description`     | text      |                                |
 | `title`           | string    | not null                       |
 | `date_taken`      | datetime  |                                |
 | `date_uploaded`   | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-* `user_id`, foreign key, indexed
-* `album_id`, foreign key, indexed
+* `user_id` foreign key references `users`
+* `album_id` foreign key references `albums`
 
-
-### `Albums`
+### `albums`
 
  Column            | Data Type | Details                        |
 |-------------------|-----------|--------------------------------|
 | `id`              | integer   | not null, primary key, indexed |
-| `user_id`         | integer   | not null, unique, indexed      |
+| `user_id`         | integer   | not null, unique, indexed, foreign key   |
 | `name`            | string    | not null, unique               |
 | `description`     | text      |                                |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-* `user_id`, foreign key, indexed
+* `user_id` foreign key references `users`
 
-### `Comments`
+### `comments`
 
  
 
 Column            | Data Type | Details                        |
 |-------------------|-----------|--------------------------------|
 | `id`              | integer   | not null, primary key, indexed |
-| `author_id`       | integer   | not null, unique, indexed      |
-| `photo_id`        | integer   | not null, unique, indexed      |
+| `author_id`       | integer   | not null, unique, indexed, foreign key      |
+| `photo_id`        | integer   | not null, unique, indexed, foreign key      |
 | `body`            | string    | not null                       |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-* `author_id`, foreign key, indexed
-* `photo_id`, foreign key, indexed
+* `author_id` foreign key references `users`
+* `photo_id` foreign key references `photos`
 
-### `Tags`
+
+### `tags`
 
  Column            | Data Type | Details                        |
 |-------------------|-----------|--------------------------------|
@@ -70,24 +70,24 @@ Column            | Data Type | Details                        |
 
 # Joins Tables
 
-### `AlbumPhotos`
+### `album_photos`
 
  Column            | Data Type | Details                        |
 |-------------------|-----------|--------------------------------|
 | `id`              | integer   | not null, primary key, indexed |
-| `album_id`              | integer   | not null, indexed |
-| `photo_id`              | integer   | not null, indexed |
+| `album_id`              | integer   | not null, indexed, foreign key, unique |
+| `photo_id`              | integer   | not null, indexed, foreign key, unique |
 
-* `album_id`, foreign key, indexed
-* `photo_id`, foreign key, indexed
+* `album_id` foreign key references `albums`
+* `photo_id` foreign key references `photos`
 
-### `PhotoTags`
+### `taggings`
 
  Column            | Data Type | Details                        |
 |-------------------|-----------|--------------------------------|
 | `id`              | integer   | not null, primary key, indexed |
-| `tag_id`              | integer   | not null, indexed |
-| `photo_id`              | integer   | not null, indexed |
+| `tag_id`              | integer   | not null, indexed, foreign key, unique|
+| `photo_id`              | integer   | not null, indexed, foreign key, unique |
 
-* `tag_id`, foreign key, indexed
-* `photo_id`, foreign key, indexed
+* `tag_id` foreign key references `tags`
+* `photo_id` foreign key references `photos`
