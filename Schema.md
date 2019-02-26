@@ -1,7 +1,7 @@
 # Navigation
 
-1. [Database Schema](https://github.com/gradyzhu/smilr/wiki/Schema/_edit#user)
-2. [Joins Tables](https://github.com/gradyzhu/smilr/wiki/Schema/_edit#joins-tables)
+1. [Database Schema](https://github.com/gradyzhu/smilr/wiki/Schema/#user)
+2. [Joins Tables](https://github.com/gradyzhu/smilr/wiki/Schema/#joins-tables)
 
 # Database Schema
 
