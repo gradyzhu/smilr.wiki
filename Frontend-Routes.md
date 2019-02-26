@@ -52,6 +52,5 @@ The following routes, defined in App, will render components between `NavBar` an
 
 * `/tags/:tagId`
   * `PhotosIndex`
-    * renders many `PhotosIndexItem`
-    * view all photos with specific tag
+    * view all photos with specific tag, renders many `PhotoIndexItem`
 
