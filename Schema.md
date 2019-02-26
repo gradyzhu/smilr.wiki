@@ -67,9 +67,6 @@ Column            | Data Type | Details                        |
 | `name`            | string    | not null                       |
 | `created_at`      | datetime  | not null                       |
 
-* `photo_id`, foreign key
-
-
 
 # Joins Tables
 
