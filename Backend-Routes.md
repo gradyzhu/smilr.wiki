@@ -48,7 +48,7 @@
 | Route                                  | Description                               |
 | ---------------------------------------|-------------------------------------|
 | `POST /api/photos/:photo_id/comments`  | creates a new comment               |
-| `POST /api/comments/:id`               | creates a new comment               |
+| `PATCH /api/comments/:id`              | edits an existing comment           |
 | `DELETE /api/comments/:id`             | deletes a comment                   |
 
 ### `tags`
