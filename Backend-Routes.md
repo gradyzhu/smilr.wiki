@@ -17,7 +17,7 @@
 | Route                     | Description      |
 | ------------------------- |-------------|
 | `POST /api/session`       | logs in user  |
-| `DELETE /api/sessions`    | logs out user | 
+| `DELETE /api/session`    | logs out user | 
 
 
 ### `photos`
