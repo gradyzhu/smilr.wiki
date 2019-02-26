@@ -20,8 +20,8 @@
 | `id`              | integer   | not null, primary key, indexed |
 | `user_id`         | integer   | not null, unique, indexed, foreign key      |
 | `album_id`        | integer   | indexed, foreign key                        |
-| `description`     | text      |                                |
 | `title`           | string    | not null                       |
+| `description`     | text      |                                |
 | `date_taken`      | datetime  |                                |
 | `date_uploaded`   | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
