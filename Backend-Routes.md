@@ -27,7 +27,6 @@
 | `GET /api/photos`               | shows all photos                      |
 | `GET /api/photos/:id`           | shows a specific photo                |
 | `POST /api/photos`              | creates a photo                     |
-| `POST /api/photos/:id`          | edits a photo                         |
 | `PATCH /api/photos/:id`         | updates a photo                       |
 | `DELETE /api/photos/:id`        | deletes a photo                       |
 | `GET /api/users/:user_id/photos`| shows all of a user's photos |
