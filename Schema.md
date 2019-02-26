@@ -78,6 +78,8 @@ Column            | Data Type | Details                        |
 | `album_id`              | integer   | not null |
 | `photo_id`              | integer   | not null |
 
+* `album_id`, foreign key
+* `photo_id`, foreign key
 
 ### `PhotoTags`
 
@@ -86,3 +88,6 @@ Column            | Data Type | Details                        |
 | `id`              | integer   | not null, primary key, indexed |
 | `tag_id`              | integer   | not null |
 | `photo_id`              | integer   | not null |
+
+* `tag_id`, foreign key
+* `photo_id`, foreign key
