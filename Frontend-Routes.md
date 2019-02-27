@@ -44,9 +44,9 @@ The following routes, defined in App, will render components between `NavBar` an
 * `/albums/:albumId`
   * `AlbumIndexItem`
     * renders many `PhotoIndexItem`
-* `/albums/:albumId`
-  * `AlbumIndexItem`
-    * renders many `PhotoIndexItem`
+* `/albums/:albumId/edit`
+  * `AlbumEditForm`
+    * renders album edit form
 
 ### Tags
 
