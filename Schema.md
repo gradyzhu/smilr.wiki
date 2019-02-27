@@ -79,19 +79,21 @@ Column            | Data Type | Details                        |
  Column            | Data Type | Details                        |
 |-------------------|-----------|--------------------------------|
 | `id`              | integer   | not null, primary key, indexed |
-| `album_id`              | integer   | not null, indexed, foreign key, unique |
-| `photo_id`              | integer   | not null, indexed, foreign key, unique |
+| `album_id`              | integer   | not null, indexed, foreign key|
+| `photo_id`              | integer   | not null, indexed, foreign key|
 
-* `album_id` foreign key references `albums`
-* `photo_id` foreign key references `photos`
+* `album_id` references `albums` 
+* `photo_id` references `photos`
+* `[:album_id, :photo_id]` unique: true
 
 ### `taggings`
 
  Column            | Data Type | Details                        |
 |-------------------|-----------|--------------------------------|
 | `id`              | integer   | not null, primary key, indexed |
-| `tag_id`              | integer   | not null, indexed, foreign key, unique|
-| `photo_id`              | integer   | not null, indexed, foreign key, unique |
+| `tag_id`              | integer   | not null, indexed, foreign key|
+| `photo_id`              | integer   | not null, indexed, foreign key|
 
-* `tag_id` foreign key references `tags`
-* `photo_id` foreign key references `photos`
+* `tag_id` foreign key `tags`
+* `photo_id` foreign key `photos`
+* `[:tag_id, :photo_id]` unique: true
