@@ -19,21 +19,24 @@
         userId: 11,
         albumId: 1,
         title: "back at Moe's",
-        description: "the boy barney and I having a grandiose time"
+        description: "the boy barney and I having a grandiose time",
+        imageUrl: "www.google.com"
       },
       2: {
         id: 2,
         userId: 11,
         albumId: null,
         title: "mags-lis-bart",
-        description: "these silly kids will never grow up"
+        description: "these silly kids will never grow up",
+        imageUrl: "www.google.com"
       },
       3: {
         id: 3,
         userId: 25,
         albumId: null,
         title: "thrill-house",
-        description: "no comment needed"
+        description: "no comment needed",
+        imageUrl: "www.google.com"
       },
       4: {
         id: 4,
@@ -41,6 +44,7 @@
         albumId: null,
         title: "me and my little sister!",
         description: "you're a pain in the butt but i still love ya",
+        imageUrl: "www.google.com"
       }
     },
     albums: {
