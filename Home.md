@@ -1,6 +1,6 @@
 Welcome to the smilr wiki!
 
-[LIVE DEMO](https://google.com)
+### [Live Demo](https://smilr.herokuapp.com/)
 
 
 * [Backend Routes](https://github.com/gradyzhu/smilr/wiki/Backend-Routes)
