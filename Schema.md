@@ -22,7 +22,7 @@
  Column            | Data Type | Details                                      |
 |-------------------|-----------|--------------------------------             |
 | `id`              | integer   | not null, primary key, indexed              |
-| `user_id`         | integer   | not null, unique, indexed, foreign key      |
+| `user_id`         | integer   | not null, indexed, foreign key      |
 | `album_id`        | integer   | indexed, foreign key                        |
 | `title`           | string    |                                             |
 | `description`     | text      |                                             |
@@ -38,8 +38,8 @@
  Column            | Data Type | Details                        |
 |-------------------|-----------|--------------------------------|
 | `id`              | integer   | not null, primary key, indexed |
-| `user_id`         | integer   | not null, unique, indexed, foreign key   |
-| `name`            | string    | not null, unique               |
+| `user_id`         | integer   | not null, indexed, foreign key |
+| `name`            | string    | not null                       |
 | `description`     | text      |                                |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
@@ -53,8 +53,8 @@
 Column            | Data Type | Details                        |
 |-------------------|-----------|--------------------------------|
 | `id`              | integer   | not null, primary key, indexed |
-| `author_id`       | integer   | not null, unique, indexed, foreign key      |
-| `photo_id`        | integer   | not null, unique, indexed, foreign key      |
+| `author_id`       | integer   | not null, indexed, foreign key |
+| `photo_id`        | integer   | not null, indexed, foreign key |
 | `body`            | string    | not null                       |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
